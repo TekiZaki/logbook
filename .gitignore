@@ -1,0 +1,49 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ/IDE
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+**/ios/Flutter/.last_build_id
+
+# Android/iOS
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/key.properties
+/android/app/*.jks
+/android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+ios/Pods/
+
+# Environment
+.env
+.env.*
+
+# Firebase (jika digunakan)
+lib/firebase_options.dart
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
